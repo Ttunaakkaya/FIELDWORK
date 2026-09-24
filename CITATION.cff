@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FIELDWORK: deadline-constrained robotic sampling with Gaussian processes"
+type: software
+authors:
+  - family-names: Akkaya
+    given-names: Tolga Tuna
+version: 0.1.0
+date-released: 2026-09-25
+license: MIT
+abstract: >-
+  A CPU simulator for multi-robot and single-USV environmental mapping with
+  Gaussian processes, timed Bellman planning and constrained control. It includes
+  a separate profile of the ECC 2025 hierarchy of Suenaga, Hanif, Uto and
+  Hatanaka, frozen held-out comparisons, and a single-USV replanning pilot in
+  which planning time is charged to the mission clock.

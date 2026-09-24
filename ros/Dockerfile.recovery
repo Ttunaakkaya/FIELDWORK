@@ -1,0 +1,9 @@
+FROM fieldwork-ros-control:79e77ce
+RUN python3 -m pip install --no-cache-dir scipy==1.11.4
+COPY attain_sampling /checks/attain_sampling
+COPY ros_recovery.py /checks/ros_recovery.py
+COPY source-manifest.json /checks/source-manifest.json
+ENV PYTHONPATH=/checks:/upstream/field_manager
+ENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+WORKDIR /checks
+CMD ["/bin/bash", "-c", "source /opt/ros/humble/setup.bash && python3 /checks/ros_recovery.py"]

@@ -1,0 +1,7 @@
+FROM fieldwork-ros-smoke:79e77ce
+RUN apt-get update && apt-get install -y --no-install-recommends python3-matplotlib && rm -rf /var/lib/apt/lists/*
+COPY upstream/htnk-lab-Multi-USV-Benchmark-79e77ce /upstream
+COPY ros_control_smoke.py /checks/ros_control_smoke.py
+ENV PYTHONPATH=/upstream/field_manager
+WORKDIR /checks
+CMD ["/bin/bash", "-c", "source /opt/ros/humble/setup.bash && python3 /checks/ros_control_smoke.py"]

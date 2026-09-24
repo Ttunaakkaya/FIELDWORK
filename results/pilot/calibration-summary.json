@@ -1,0 +1,105 @@
+{
+  "analysis_elapsed_seconds_this_invocation": 4.60977769999954,
+  "checkpoints": [
+    "draws-000000-000128.npz",
+    "draws-000128-000256.npz",
+    "draws-000256-000384.npz",
+    "draws-000384-000512.npz",
+    "draws-000512-000640.npz",
+    "draws-000640-000768.npz",
+    "draws-000768-000896.npz",
+    "draws-000896-001024.npz",
+    "draws-001024-001152.npz",
+    "draws-001152-001280.npz",
+    "draws-001280-001408.npz",
+    "draws-001408-001536.npz",
+    "draws-001536-001664.npz",
+    "draws-001664-001792.npz",
+    "draws-001792-001920.npz",
+    "draws-001920-002048.npz"
+  ],
+  "completed_draws": 2048,
+  "construction_seconds_quantiles": [
+    0.0008853999997882056,
+    0.0014268000004449277,
+    0.0025156899996545685,
+    0.003430300000218267
+  ],
+  "coordinate_union_count": 55,
+  "factor_covariance_max_abs_error": 7.993605777301127e-15,
+  "failed_draws": 0,
+  "interpretation": "Matched latent variance is conditional expected spatial MSE (up to recorded numerical regularization); it is not realized MSE, mean RMSE, or a mismatch guarantee.",
+  "mean_latent_posterior_variance": 0.37657718126008727,
+  "mse_minus_variance": {
+    "ci95": [
+      -0.01278647352079322,
+      0.0024691823874068595
+    ],
+    "half_width": 0.0076278279541000405,
+    "independent_units": 2048,
+    "mean": -0.005158645566693181,
+    "standard_error": 0.0038895193093450003
+  },
+  "mse_to_variance_ratio": {
+    "ci95": [
+      0.9660455434978624,
+      1.0065569092082123
+    ],
+    "half_width": 0.0202556828551749,
+    "independent_units": 2048,
+    "mean": 0.9863012263530373,
+    "standard_error": 0.010328611245986942
+  },
+  "noise_mean_by_draw": {
+    "ci95": [
+      -0.005649787954555481,
+      0.0009025676651592657
+    ],
+    "half_width": 0.0032761778098573733,
+    "independent_units": 2048,
+    "mean": -0.0023736101446981076,
+    "standard_error": 0.0016705616499174574
+  },
+  "noise_repeat_indices_correlation": -0.004867408059530269,
+  "noise_second_moment_by_draw": {
+    "ci95": [
+      0.038514253332530626,
+      0.040338672021255156
+    ],
+    "half_width": 0.0009122093443622676,
+    "independent_units": 2048,
+    "mean": 0.03942646267689289,
+    "standard_error": 0.0004651462880930428
+  },
+  "posterior_formula_max_abs_error": 4.6629367034256575e-15,
+  "precision_target_met": true,
+  "prior_covariance_max_standardized_error": 2.56643123005875,
+  "prior_covariance_relative_frobenius_error": 0.05865975178877588,
+  "protocol_sha256": "a170c2dd3e5c0d978688a3afa89dc2c0857041c2555e57e5702a88e624ac256c",
+  "query_point_count": 49,
+  "realized_spatial_mse": {
+    "ci95": [
+      0.36379070773929406,
+      0.37904636364749417
+    ],
+    "half_width": 0.0076278279541000405,
+    "independent_units": 2048,
+    "mean": 0.3714185356933941,
+    "standard_error": 0.0038895193093450003
+  },
+  "regularization_expected_mse_max_abs_difference": 1.1910716857244097e-10,
+  "regularization_variance_max_abs_difference": 1.1910694652783604e-10,
+  "repeat_visit_max_abs_difference": 0.0,
+  "spatial_mean_pointwise_95pct_coverage": {
+    "ci95": [
+      0.9495589635266769,
+      0.9541798757590373
+    ],
+    "half_width": 0.0023104561161801495,
+    "independent_units": 2048,
+    "mean": 0.9518694196428571,
+    "standard_error": 0.001178128784675403
+  },
+  "status": "complete",
+  "variance_inside_mse_95pct_interval": true
+}

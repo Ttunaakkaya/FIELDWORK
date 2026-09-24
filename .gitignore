@@ -1,0 +1,48 @@
+# Python environments and caches
+.venv/
+.uv-cache/
+.python/
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local settings
+.env
+.env.*
+
+# Generated runs (every command writes a new folder here)
+outputs/*
+!outputs/.gitkeep
+output/
+tmp/
+
+# Licensed papers stay local
+references/private/*
+!references/private/.gitignore
+!references/private/README.md
+
+# Pinned upstream checkout and staged container sources for the ROS runs
+ros/upstream/
+ros/generated/
+
+# Rendered media
+*.mp4
+*.gif

@@ -1,0 +1,222 @@
+{
+  "schema": "replanning-protocol-v1",
+  "split": "development",
+  "frozen_utc": "2026-09-24T15:17:44.358183+00:00",
+  "source_hashes": {
+    "pyproject.toml": "7e30524af7c351fad2516efc31dc1dc893f9448b3162f291f1f5875e0c8962c2",
+    "scripts/analyze_replanning_pilot.py": "13b52971825305684169b7667a79e92bd944db93f0be037be652ba4eebf97e50",
+    "scripts/run_replanning_pilot.py": "70230ef97044ef03502e242f2f9fcfde57d94e2c0d65f83dc4d4be64d08cde6f",
+    "src/attain_sampling/__init__.py": "28962c5f99b70ffc48fc8ae1fa879eddc58a2acda723151ddf64e851ce08d500",
+    "src/attain_sampling/__main__.py": "bfb7f0f25d08c668f32a15024e587a1f457cc88516a49db92cd9f75d42d4af3c",
+    "src/attain_sampling/_cli_commands.py": "14246ebc984d1da9055b2e4415703525de554e29f80c570f010e4d4230c6b7c9",
+    "src/attain_sampling/_version.py": "f94613a4af2546ecdcc3d0445a47411f22624bfbe3be0d0fd3a5a8db1b3efaeb",
+    "src/attain_sampling/attainability/__init__.py": "7a0b4fb226104c48e25c2f48e6254859551764802ddc8c99a79355979a806723",
+    "src/attain_sampling/attainability/budget.py": "bef64a91c0cb4e6344ee4b63300e5177b091acb61772f96f01c7d4dc754054a3",
+    "src/attain_sampling/attainability/policy.py": "fdf3db4b0fefa205b60e521ae22e8ad38ff13d33326bae116331a5b0b84ab9b5",
+    "src/attain_sampling/attainability/protocol.py": "400143265e6ac764292b466f05c601301ddda83af3a4aa5634dc025df408a043",
+    "src/attain_sampling/attainability/rollout.py": "a3e0ac3bd8dc4fc187152b68935b872618a35985690133483fd3f9bbfbaf8dae",
+    "src/attain_sampling/cli.py": "5204bc8a690e737517d9434c37efb436efd9bdf5b7485ae110c08e5dfc7471fa",
+    "src/attain_sampling/config.py": "c18f205f9b00b52f0a92067eb6b9267e2dcddbf1b3bc91371eee83a1e6fd1092",
+    "src/attain_sampling/control/__init__.py": "28a1711c5cc332871019466896d0732ded8764663a3bf20fc1999e0b5e49d498",
+    "src/attain_sampling/control/benchmark_gate.py": "55e7ac4bed5b08614b2be6f72a996809a602adb953cac2812d132bbdaa815f1f",
+    "src/attain_sampling/control/benchmark_routes.py": "4caffcc590021de905285295e06ba6feb9e805be89a31b0c9748b74c903f1bc1",
+    "src/attain_sampling/control/ecc_qp.py": "c87ebf86403d68045b330169d13664f8e1f58075beae0f96820672e7d237c3df",
+    "src/attain_sampling/control/qp.py": "de07ac078a020e80e681b59b481618cab7cc6b07753cece0c09ccd7aa314374b",
+    "src/attain_sampling/control/rate_constraint.py": "aad00b30394f7bb776396eee66b2ea8c4f3e31ecc5c0566f10c8ad5388c4cf58",
+    "src/attain_sampling/demo/__init__.py": "2c31b3b68c2964785debe389d2b8be60933b950863c5a873acd1e0c61909200a",
+    "src/attain_sampling/demo/_artifacts.py": "e7cd0f73eee2695ffd1f902cf57a2b91073346757c406e15b52fdc52396c7641",
+    "src/attain_sampling/demo/_validation.py": "abfe9892d1f9768a6441d01a91cf0a06d4ea7ca0733eb4a5f8ec5c9367808d0a",
+    "src/attain_sampling/demo/render.py": "7c8a0c2a72bbedc98560efd84ac01d6f217cb6aaa44202df004cb6b53a773f56",
+    "src/attain_sampling/demo/runner.py": "b50bd571dcbc80611a545a76c4201886190254e838213a1bb406059edb57a063",
+    "src/attain_sampling/demo/server.py": "e9717f6caa6d38b4538f4d5820825449c8eb6074cfa75306f9ea17017eb1e36a",
+    "src/attain_sampling/eval/__init__.py": "fdc0fd3ff3a9964d032fb369c2f02289d2dd5cecd4c251c61a29ffa826273837",
+    "src/attain_sampling/eval/_analysis.py": "1e343e11d2642208ba70dd4526e4cff6b3b44c342b4d85a1b9d191bbd93f155a",
+    "src/attain_sampling/eval/_metrics.py": "7f8729fbad79dc57fa4bbd6092327c2ade3dcdb5dbefba1e247650f3fa2a980d",
+    "src/attain_sampling/eval/_protocol.py": "f5d934cb297a336167e05c61ff572019f775e07d58afc913dbb89e95fe14c1af",
+    "src/attain_sampling/eval/_statistics.py": "ebe78ab04072756fd269a45e0ac8592f5be0a48fde844a26df44ff57ac0bff3c",
+    "src/attain_sampling/eval/artifacts.py": "65f3209ba46a1a6c4ad34b5e2e64b6c7a2a0e17fa186a9adf8b5f956213b119a",
+    "src/attain_sampling/eval/m6.py": "167ca310acc7c8249c83bc7d42b7c29c9af32b7fbbf0149d9af049d901f0370e",
+    "src/attain_sampling/eval/m7.py": "8d3dccbab1773c89d7477274b403697a2be02c113d5013c2a9cbd07918ae783a",
+    "src/attain_sampling/eval/m7_v2.py": "d7ed35cb5002cd2a42f591375c7fc1f24e14874933c2b371d9d937cfa5c4d910",
+    "src/attain_sampling/eval/replanning_fields.py": "83addd44c17edb8b22467bbed9a411031800b4ad18973fe6dd04d6d4af978054",
+    "src/attain_sampling/fields/__init__.py": "bb4b1de468232a70d5cb776ea9b05ca6068c4e2f5e0499452a03745118e961a1",
+    "src/attain_sampling/fields/base.py": "23d2e2c5ff19710f37309ac2e8f66929147d32e63ae63c00802cc7ca58d49d1b",
+    "src/attain_sampling/gp/__init__.py": "3c398be00887c1c2e279f97f2b4313857a7a580bf115088bb10b955a38acdceb",
+    "src/attain_sampling/gp/_linalg.py": "bb8eeb3ce039984406c6bedf6d7bcbed9de63ea1e2d6ec0b32c1f20fec42f73b",
+    "src/attain_sampling/gp/exact.py": "a396a70bf956a85ba23c0d345e9f1323d4245b70674c258b9cf6dc8c760a462a",
+    "src/attain_sampling/gp/protocol.py": "5947229ce5af9f7748e3ebfeee6b2d04ec12d6ffa55ae19e5ebed926bdc90fdd",
+    "src/attain_sampling/gp/sogp.py": "ee3f4030719445aecf5c69cd6aecb01db20ce648f0b986d7b0e981ec20a3c19c",
+    "src/attain_sampling/integrations/__init__.py": "b54c549fbf1d0c6624a5b00fd13f1ff3f25e1b98d8949e70da34de13df5030f3",
+    "src/attain_sampling/integrations/benchmark.py": "0eec870c385518dd21f1cdedcedafb5659a30d3a4996910a94f79a7ca6a9359f",
+    "src/attain_sampling/integrations/benchmark_async.py": "e65b352bd52d3e3cb405efbc69bd19d835fda5c742e7d5fa610ce8d5c5b66399",
+    "src/attain_sampling/planning/__init__.py": "cf5452385243ab51b0093f590f40ec38caf4b5ad6767350f1f41bd4211cd050b",
+    "src/attain_sampling/planning/_common.py": "63e519d096c3c68c1e8e0b0eae16c91bccd701775c229004903cae8fbf38e0b4",
+    "src/attain_sampling/planning/benchmark_adaptive.py": "94c329ab850ab7b9db9ee093f030efdffbe3a8296ba29b09ec0b920965d6dab1",
+    "src/attain_sampling/planning/benchmark_recovery.py": "d63226d089c02b528e7b64766d0c632bd1ada20ce705e305545564a79dc8d260",
+    "src/attain_sampling/planning/cell_mdp.py": "5385ec9fa52f6e30a8355357c099fa4f98dcd423f77d4c1926484be12455bc13",
+    "src/attain_sampling/planning/clock.py": "1e2b7a92f0efd18c7ab47197c79c998b36cff147b788c1960dae91ba0c1f6a88",
+    "src/attain_sampling/planning/measurement_capacity.py": "fbe8d83700a7561fe5bf77e50a1f45a5147103f141ae230c3342d00a3c06d3a1",
+    "src/attain_sampling/planning/primitive_dp.py": "0007cf06e7bfa781daa9cddea54ac1ce0a84fb9bcc72477761ffd0a00487d922",
+    "src/attain_sampling/planning/receipt_forecast.py": "31a6c4d3e799970c7a576494ee716ec9186b6501c4fbdee3eb7ed6f861e4027a",
+    "src/attain_sampling/planning/timed_dp.py": "ad35a32cb585f4f2204a1d18260aa3170d3ef7140e40c7ccfa9dd5f87f19537d",
+    "src/attain_sampling/planning/types.py": "0d2a16066968a839d64dc9d8418a6b1d0f55dfa4fbf37a7fc841a1f00f3dfa3b",
+    "src/attain_sampling/random.py": "65b8b76e85d9e39bcdb6101fe19eff3fde98afa3fd6978f8434855015d7f9e07",
+    "src/attain_sampling/sim/__init__.py": "1460b3e095c21a6c9d5b5e8cef0c4ae68c397c092c17764ea00e7019dbc57609",
+    "src/attain_sampling/sim/_recovery_forecast.py": "de1494e420afd4ef14b620f8c9359ac6f7a50ebeb6905552b52ad803f93b7b91",
+    "src/attain_sampling/sim/_recovery_loss.py": "bfe02849bb845d76d3563da823db99f9fcb4d38949edcf464540c19fac5335a9",
+    "src/attain_sampling/sim/_recovery_monitor.py": "4100ea0d71914d25d62e270c3e36454e732e5de8ebf8c34d7a13baea559693e5",
+    "src/attain_sampling/sim/benchmark_profile.py": "b527fd1aab1d7a38736359748bfbb4f430f2ad783947585a1617ad55dca41c69",
+    "src/attain_sampling/sim/benchmark_recovery.py": "8aeb52224670848fa6cc444402e624ac3c0933a99d4e1c1f2a1f1d1cdafeb321",
+    "src/attain_sampling/sim/ecc2025.py": "9228c98ed4eb9ba3aa33a2d695f64ceadb854b226493c41090bdc966cfeea084",
+    "src/attain_sampling/sim/ecc2025_figures.py": "d49f2693f3705d60e761dd81a55d530207457159bcd79eedafd18796dfce1694",
+    "src/attain_sampling/sim/mapping.py": "4d3d1a53bffe2b3105f6b3b810d6585cd316905c3e284740ab38b16b992abc49",
+    "src/attain_sampling/sim/mapping_config.py": "63a3940fed4d3f1124e79df80849e230a8adac6e547edf1afaf3717f1613d61f",
+    "src/attain_sampling/sim/mapping_motion.py": "d94219856c9896de56c87b552ae7ef819ce91d9b950fdeb45895c172e922611e",
+    "src/attain_sampling/sim/matched_field.py": "d260730fac005a3d3ebf2692ca2896a826c703a3b80be5bee431f378062d6bd5",
+    "src/attain_sampling/sim/recovery.py": "2815b777735664babeeee92369855c24e0cdf998758956ea4c934ca8eb7ba08b",
+    "src/attain_sampling/sim/replanning_pilot.py": "9e906a9be065200d93773f700b9c79eeac3b90db36276ed70db067c58242f343",
+    "src/attain_sampling/sim/scheduler.py": "08fc92656e655a57c3bf4c8bd3a19a8289850de1409c78a9a254895ea4e27771",
+    "src/attain_sampling/sim/usv.py": "6dc6909756a4428b52da8ff4de722f4d72e11912352ff13bd2b1828f5be4f7a7",
+    "src/attain_sampling/sources/__init__.py": "08c33ffd64110585d88e33a884094d1025b70cf3605e5206fbad9f84fdba4e1c",
+    "src/attain_sampling/sources/ecc2025.py": "f1dc07aab8f6ce89493ed143d4b5c02bfdf90d110f42e9039e3838e089e302d9",
+    "uv.lock": "1ddf40a0ce5956682f540cf88300225aebae1b3ec78ea488a8b84b7e3d6bc644"
+  },
+  "geometries": [
+    {
+      "id": "development-00",
+      "geometry_seed": 41000,
+      "domain": [
+        41.97957305806848,
+        29.96362352787081
+      ],
+      "disturbance_seed": 42000,
+      "field_seed": 43000,
+      "noise_seed": 44000
+    },
+    {
+      "id": "development-01",
+      "geometry_seed": 41001,
+      "domain": [
+        46.98265516831251,
+        25.533645349981427
+      ],
+      "disturbance_seed": 42001,
+      "field_seed": 43001,
+      "noise_seed": 44001
+    },
+    {
+      "id": "development-02",
+      "geometry_seed": 41002,
+      "domain": [
+        40.6847573059782,
+        32.555142896192
+      ],
+      "disturbance_seed": 42002,
+      "field_seed": 43002,
+      "noise_seed": 44002
+    },
+    {
+      "id": "development-03",
+      "geometry_seed": 41003,
+      "domain": [
+        41.689991079656714,
+        25.406937831105385
+      ],
+      "disturbance_seed": 42003,
+      "field_seed": 43003,
+      "noise_seed": 44003
+    },
+    {
+      "id": "development-04",
+      "geometry_seed": 41004,
+      "domain": [
+        40.4743589662174,
+        33.41600562843668
+      ],
+      "disturbance_seed": 42004,
+      "field_seed": 43004,
+      "noise_seed": 44004
+    },
+    {
+      "id": "development-05",
+      "geometry_seed": 41005,
+      "domain": [
+        39.7553042620343,
+        32.73928668940568
+      ],
+      "disturbance_seed": 42005,
+      "field_seed": 43005,
+      "noise_seed": 44005
+    },
+    {
+      "id": "development-06",
+      "geometry_seed": 41006,
+      "domain": [
+        48.21181232292195,
+        36.56663286209691
+      ],
+      "disturbance_seed": 42006,
+      "field_seed": 43006,
+      "noise_seed": 44006
+    },
+    {
+      "id": "development-07",
+      "geometry_seed": 41007,
+      "domain": [
+        36.724937081673595,
+        29.552770521205048
+      ],
+      "disturbance_seed": 42007,
+      "field_seed": 43007,
+      "noise_seed": 44007
+    }
+  ],
+  "conditions": {
+    "nominal": [
+      0,
+      0
+    ],
+    "motion": [
+      0.25,
+      0
+    ],
+    "loss": [
+      0,
+      0.25
+    ],
+    "combined": [
+      0.25,
+      0.25
+    ]
+  },
+  "duration_s": 30,
+  "dt": 0.5,
+  "sample_period_s": 5,
+  "request_period_s": 10,
+  "release_delay_s": 1.5,
+  "budgets_s": [
+    0.25,
+    0.75
+  ],
+  "primary_budget_s": 0.75,
+  "shock_probability": 0.15,
+  "grid_shape": [
+    10,
+    7
+  ],
+  "primary_threshold": 0.55,
+  "threshold_sensitivity": [
+    0.5,
+    0.55,
+    0.6
+  ],
+  "effect_threshold": 0.01,
+  "precision_halfwidth": 0.005,
+  "gate": "A=ordinary-greedy nominal terminal cost minus family oracle; M=strong cheap/rollout/reuse per-state envelope cost minus oracle at .75s. Mean decisions and four conditions within each geometry; t95 CI across geometries. Positive: both lower bounds>.01 and both halfwidths<=.005. Negative: either upper bound<.01 with its halfwidth<=.005. Else unresolved. One 8-geometry followup after unresolved development, then defer learner if unresolved.",
+  "confirmation": "Fresh 12 geometries, same A/M contrasts and practical/precision criteria. No tuning or learner after negative/unresolved development gate. End-to-end adaptive/cheap/reuse at .75s are secondary.",
+  "exclusion": "None. Preserve failures; a failure invalidates the gate pending repair/rerun in a new version, with superseded outputs retained.",
+  "timing": "Serial one-thread BLAS; measured workers replayed with fixed release. Whole work units, conservative time-to-start estimate, no hard cap/preemption. Overrun consumes recorded time and leaves target unchanged; worker busy blocks requests. Final .5s admission interval commits incumbent motion with current observed innovation. No sensor event at release. Validation/copy must fit reserved interval.",
+  "headroom_scope": "Nominal futures from observed adaptive histories; hidden future shocks. The best-of-three cheap envelope is privileged and not a deployed comparator. Six candidates: retain, adaptive greedy, four heading-relative turns.",
+  "cost_rationale": "profile-final.json: adaptive .046s, 6-candidate exhaustive .773s; .25s exposes sparse evaluation, .75s approaches family cost; 1.5s common service includes .5s admission. No action-lattice expansion.",
+  "threshold_rationale": ".01 variance is 1% of unit prior variance and about 1.8% of the fixed .55 secondary target. Halfwidth .005 resolves half this effect."
+}

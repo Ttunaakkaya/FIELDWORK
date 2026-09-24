@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.parquet binary
+*.npz binary
+
+# Hash-pinned evidence keeps its exact bytes.
+reports/figures/m8/stopped_robots.json -text
+results/** -text
