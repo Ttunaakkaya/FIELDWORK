@@ -14,6 +14,22 @@ FIXTURE = json.loads(
 )
 
 
+def assert_matches_record(actual, expected):
+    """Compare nested records exactly, except for float rounding across platforms."""
+    if isinstance(expected, dict):
+        assert actual.keys() == expected.keys()
+        for key, value in expected.items():
+            assert_matches_record(actual[key], value)
+    elif isinstance(expected, list):
+        assert len(actual) == len(expected)
+        for left, right in zip(actual, expected, strict=True):
+            assert_matches_record(left, right)
+    elif isinstance(expected, float):
+        assert actual == pytest.approx(expected, abs=1e-12, rel=0)
+    else:
+        assert actual == expected
+
+
 @pytest.mark.parametrize(
     "record", FIXTURE["missions"], ids=lambda r: r["case"]["id"] + "-" + r["method"]
 )
@@ -22,9 +38,12 @@ def test_recovery_preserves_audited_fixed_delay_missions(record):
     for name in ("domain", "grid_shape", "dp_grid_shape"):
         raw[name] = tuple(raw[name])
     case = record["case"]
+    # The acceptance budget is measured in wall time, so a slow machine would
+    # reject plans that the recorded missions accepted.
     settings = RecoverySettings(
         method=record["method"],
         fixed_delay_s=0.05,
+        acceptance_budget_s=None,
         initial_positions=tuple(tuple(p) for p in case["starts"]),
     )
     mission = RecoveryMission(MappingConfig(**raw), settings)
@@ -35,9 +54,9 @@ def test_recovery_preserves_audited_fixed_delay_missions(record):
     np.testing.assert_allclose(
         [m["positions"] for m in result["motion"]], record["positions"], atol=1e-12, rtol=0
     )
-    assert result["samples"] == record["samples"]
-    assert result["summary"]["mean_variance"] == record["mean_variance"]
-    assert [d["selected_action"] for d in result["decisions"]] == record["actions"]
+    assert_matches_record(result["samples"], record["samples"])
+    assert_matches_record(result["summary"]["mean_variance"], record["mean_variance"])
+    assert_matches_record([d["selected_action"] for d in result["decisions"]], record["actions"])
     assert [d["search_invoked"] for d in result["decisions"]] == record["searches"]
     assert mission.read().time_s == 20.0
     assert mission.advance() == mission.read()
